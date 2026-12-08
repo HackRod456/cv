@@ -1,0 +1,3 @@
+## Copias de seguridad
+
+El servidor cuenta con una memoria fisica que almacena las copias de seguridad de datos, archivos, configuraciones, volúmenes docker,…
